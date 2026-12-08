@@ -1,0 +1,7 @@
+class casting{
+public static void main(String args[]){
+int a = 100;
+int  b = double(a);
+System.out.println(a);
+}
+}
